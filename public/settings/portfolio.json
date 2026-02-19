@@ -1,5 +1,10 @@
 [
   {
+    "title": "CreatorsHub",
+    "type": "social",
+    "imageName": "creatorshub.png"
+  },
+  {
     "title": "Adwise",
     "type": "api",
     "imageName": "omaflow.png"
