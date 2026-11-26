@@ -8,6 +8,7 @@ Personal portfolio website for software engineer Oswaldo Montes. It presents sel
 - Vite SSG for static site generation
 - Tailwind CSS 3
 - VueUse
+- OpenAI Codex (AI-assisted design and development)
 
 ## Getting started
 
