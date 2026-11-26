@@ -1,15 +1,8 @@
 <script setup>
-import {onBeforeMount, ref} from "vue";
-import {fetchSetting} from "@/helpers/fetch.js";
+import portfolio from "@/data/portfolio.json";
 import SlideImageList from "@/components/lists/SlideImageList.vue";
 import CardWithBlueBackground from "@/components/cards/CardWithBlueBackground.vue";
 
-const portfolio =  ref([])
-
-onBeforeMount(() => {
-  fetchSetting('portfolio.json')
-      .then(response => portfolio.value = response)
-})
 </script>
 
 <template>

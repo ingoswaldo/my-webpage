@@ -1,17 +1,10 @@
 <script setup>
 
 import CardWithUnderlineTitle from "@/components/cards/CardWithUnderlineTitle.vue";
-import {onBeforeMount, ref} from "vue";
-import {fetchSetting} from "@/helpers/fetch.js";
+import experience from "@/data/jobs.json";
 import TimelineList from "@/components/lists/TimelineList.vue";
 import XlContainer from "@/components/containers/XlContainer.vue";
 
-const experience = ref([])
-
-onBeforeMount(() => {
-  fetchSetting('jobs.json')
-      .then(response => experience.value = response)
-})
 </script>
 
 <template>

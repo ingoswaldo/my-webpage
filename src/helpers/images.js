@@ -1,5 +1,11 @@
+const images = import.meta.glob('../assets/images/*', {
+    eager: true,
+    import: 'default',
+    query: '?url',
+})
+
 export const getImageURL = (imageName) => {
     if (!imageName) return
 
-    return new URL(`../assets/images/${imageName}`, import.meta.url).href
+    return images[`../assets/images/${imageName}`]
 }
