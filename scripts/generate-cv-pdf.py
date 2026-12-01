@@ -120,7 +120,7 @@ def build_page():
     text(sx, y, "Colombia", size=7.8, color=WHITE)
 
     y = section_title(sx, 300, "Core skills", GREEN)
-    for skill in ["PHP · Laravel", "Ruby · Ruby on Rails", "SQL · Data modeling", "Vue · React", "REST APIs · Integrations", "Automated testing", "Elasticsearch"]:
+    for skill in ["PHP · Laravel", "Ruby · Ruby on Rails", "SQL · Data modeling", "Vue", "REST APIs · Integrations", "Automated testing", "Elasticsearch"]:
         y = paragraph(sx, y, skill, rail_width, size=7.8, line_height=12, color=WHITE)
 
     y = section_title(sx, 440, "Education", GREEN)
@@ -140,7 +140,7 @@ def build_page():
     summary = (
         "Backend-focused software engineer with full-stack experience building and maintaining web products. "
         "Strong in PHP and Laravel, with Ruby on Rails experience and hands-on work across APIs, integrations, "
-        "data modeling, automated testing, Vue, and React."
+        "data modeling, automated testing, and Vue."
     )
     y = paragraph(mx, y, summary, PAGE_W - mx - 29, size=8.5, line_height=12)
     y += 16
