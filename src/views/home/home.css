@@ -48,7 +48,9 @@
 .home-hero h1 em { color: #536f37; font-style: normal; }
 .home-hero p { max-width: 560px; color: #65716a; font-size: 18px; line-height: 1.7; }
 .button { display: inline-flex; align-items: center; gap: 18px; padding: 15px 20px; border-radius: 3px; background: #202a24; color: #fff; font-size: 14px; text-decoration: none; }
-.home-hero .button { margin-top: 16px; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+.button--outline { border: 1px solid #202a24; background: transparent; color: #202a24; }
+.button--outline span { color: #536f37; }
 
 .case-study {
   display: grid;
