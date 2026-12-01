@@ -18,14 +18,14 @@ export const caseStudies = [
     imageAlt: 'CurbsideSOS service area map',
   },
   {
-    name: 'Adwise',
+    name: 'Omaflow',
     label: '02 / API modernization · Auditability',
     summary: 'Modernizing a commerce API behind an automated, configurable order workflow.',
     role: 'Backend Developer',
     stack: 'Laravel API · React frontend',
     integrations: 'Magento · VTEX · GoSocket · Blue Express · Envíame · Reverso',
     challenge:
-      'Adwise connected customer stores to electronic invoicing, delivery, and returns. When clients configured these integrations, the sales process could run automatically. The legacy API needed a clearer structure, and the team needed to tell whether order changes came from a user or an automated process.',
+      'Omaflow connected customer stores to electronic invoicing, delivery, and returns. When clients configured these integrations, the sales process could run automatically. The legacy API needed a clearer structure, and the team needed to tell whether order changes came from a user or an automated process.',
     work:
       'I refactored the Laravel API toward a service pattern and added tests. For the audit trail, we recorded who changed what and whether the change came from a user or an automated process. To avoid putting that audit workload on the main application database, we stored the audit data in Elasticsearch.',
     workLabel: 'What I did',
@@ -33,7 +33,7 @@ export const caseStudies = [
       'The API gained a more structured foundation with test coverage, while the audit trail made the origin of order changes traceable without storing those records in the transactional database.',
     tags: ['Laravel', 'Service pattern', 'Automated integrations', 'Testing', 'Elasticsearch'],
     image: 'omaflow.png',
-    imageAlt: 'Adwise commerce operations dashboard',
+    imageAlt: 'Omaflow commerce operations dashboard',
     reverse: true,
   },
 ]
