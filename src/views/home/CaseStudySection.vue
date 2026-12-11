@@ -1,6 +1,5 @@
 <script setup>
-import { vReveal } from '@/directives/reveal.js'
-import { getImageURL } from '@/helpers/images.js'
+import { getImageSrcSet, getImageURL } from '@/helpers/images.js'
 
 defineProps({
   study: { type: Object, required: true },
@@ -9,7 +8,7 @@ defineProps({
 
 <template>
   <section :class="['case-study', { 'case-study--reverse': study.reverse }]">
-    <div v-reveal class="case-study-copy">
+    <div class="case-study-copy">
       <div class="eyebrow">{{ study.label }}</div>
       <h2>{{ study.name }}</h2>
       <p class="case-study-summary">{{ study.summary }}</p>
@@ -32,6 +31,14 @@ defineProps({
         <li v-for="tag in study.tags" :key="tag">{{ tag }}</li>
       </ul>
     </div>
-    <img v-reveal class="case-study-image" :src="getImageURL(study.image)" :alt="study.imageAlt" loading="lazy">
+    <img
+      class="case-study-image"
+      :src="getImageURL(study.image)"
+      :srcset="getImageSrcSet(study.image)"
+      sizes="(max-width: 760px) calc(100vw - 44px), (max-width: 1180px) calc((100vw - 136px) / 2), 550px"
+      :alt="study.imageAlt"
+      loading="lazy"
+      decoding="async"
+    >
   </section>
 </template>

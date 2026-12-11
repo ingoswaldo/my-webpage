@@ -1,10 +1,6 @@
-<script setup>
-import { vReveal } from '@/directives/reveal.js'
-</script>
-
 <template>
   <footer class="contact-section">
-    <div v-reveal class="content-column">
+    <div class="content-column">
       <h2>Let’s solve something together.</h2>
       <div class="contact-actions">
         <a class="button" href="mailto:info@oswaldomontes.com">info@oswaldomontes.com ↗</a>
